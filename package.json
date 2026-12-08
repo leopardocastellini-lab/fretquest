@@ -1,0 +1,11 @@
+{
+  "name": "fretquest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A browser guitar coach: listens to your playing, watches your hands, and turns practice into a game.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/dsp.test.mjs && node tests/posture.test.mjs"
+  }
+}

@@ -1,0 +1,3 @@
+# Local HTTPS certificate for phone mode: private to this PC, never publish
+.certs/
+node_modules/
