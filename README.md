@@ -4,7 +4,9 @@ FretQuest is a browser app for learning guitar. It listens to your playing throu
 
 Everything runs locally in your browser. Audio and video are analysed live and never uploaded. Progress is saved in the browser on this computer.
 
-## Start it
+**Use it online, on any device:** https://leopardocastellini-lab.github.io/fretquest/
+
+## Start it on this PC
 
 You need [Node.js](https://nodejs.org) (already installed on this PC).
 
@@ -18,7 +20,13 @@ Use Chrome or Edge, and allow the microphone (and the camera, if you want hand t
 
 ## Use it on your phone
 
-Phones only allow the microphone and camera on secure (https) addresses, so FretQuest has a **phone mode** that serves it securely over your home Wi-Fi:
+**Easiest:** open **https://leopardocastellini-lab.github.io/fretquest/** on your phone, in Chrome (Android) or Safari (iPhone), and allow the mic and camera. Then add it to your home screen: on Android tap *⋮ → Add to Home screen / Install app*; on iPhone tap *Share → Add to Home Screen*. It then opens like an app and works offline after the first visit (`manifest.webmanifest` + `sw.js`).
+
+The online copy is published from this folder's git repository through GitHub Pages. After changing the app, run `git push` and the site updates within a minute or two.
+
+### Without the internet: phone mode over home Wi-Fi
+
+Phones only allow the microphone and camera on secure (https) addresses, so FretQuest also has a **phone mode** that serves it securely from this PC over your home Wi-Fi:
 
 1. Double-click **`start-phone.bat`**. Your PC's browser opens a page with a **QR code**.
 2. With your phone on the **same Wi-Fi**, scan the QR code (or type the address shown, like `https://192.168.1.20:8443`).
@@ -26,7 +34,7 @@ Phones only allow the microphone and camera on secure (https) addresses, so Fret
 4. Allow the mic and camera. Optionally add FretQuest to your home screen.
 5. If Windows asks whether Node.js may use the network, allow it on **private networks**.
 
-The PC has to stay on while you use the phone. The phone keeps its own progress. The app is fully static, so for use anywhere without the PC, any https static host works (for example GitHub Pages); it then installs on the phone as an app and works offline after the first visit (`manifest.webmanifest` + `sw.js`).
+The PC has to stay on while you use the phone this way. In both cases the phone keeps its own progress (XP, streak, lessons), separate from this PC's.
 
 ## What's inside
 
